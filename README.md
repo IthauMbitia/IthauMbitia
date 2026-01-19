@@ -1,8 +1,5 @@
 # 👋 Hi, I'm Ithau Mbitia
 
-- 📧 Email: derrickithau@gmail.com
-- 💼 LinkedIn: # 👋 Hi, I'm Ithau Mbitia
-
 🎓 Electrical & Electronics Engineering Graduate  
 💻 Python Developer | Automation & Technical Solutions  
 ⚡ Electrical Maintenance | Troubleshooting | Programming  
